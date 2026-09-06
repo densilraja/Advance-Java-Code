@@ -4,7 +4,6 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
-import java.sql.Statement;
 
 public class Main {
 	
@@ -25,7 +24,7 @@ public class Main {
 //		st.execute("insert into demo values (1, 'densil');");
 //				+ "insert into demo values (2, 'raja');");
 		
-		PreparedStatement st = con.prepareStatement();
+		PreparedStatement st = con.prepareStatement("insert into demo values (?, ?)");
 		System.out.println("value inserted");
 	}
 
