@@ -23,7 +23,7 @@
                       value="root"/>
 
             <property name="jakarta.persistence.jdbc.password"
-                      value="densil@raja"/>
+                      value="${DB_PASSWORD}"/>
 
             <property name="hibernate.dialect"
                       value="org.hibernate.dialect.MySQLDialect"/>

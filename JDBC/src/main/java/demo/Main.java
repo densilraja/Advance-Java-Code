@@ -12,7 +12,7 @@ public class Main {
 		
 		Class.forName("com.mysql.cj.jdbc.Driver");
 		
-		Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/jdbc_demo", "root", "densil@raja");
+		Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/jdbc_demo", "root", System.getenv().getOrDefault("DB_PASSWORD", ""));
 		
 		System.out.println("jdbc connected");
 		

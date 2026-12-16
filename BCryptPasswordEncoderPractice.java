@@ -38,7 +38,7 @@ public class BCryptPasswordEncoderPractice {
          * directly in the database.
          */
 
-        String rawPassword = "densil123";
+        String rawPassword = "example-password";
 
 
         // ============================================================
@@ -78,7 +78,7 @@ public class BCryptPasswordEncoderPractice {
          *
          * User enters:
          *
-         * densil123
+         * example-password
          *
          * We should NOT simply compare:
          *
@@ -93,7 +93,7 @@ public class BCryptPasswordEncoderPractice {
          */
 
 
-        String loginPassword = "densil123";
+        String loginPassword = "example-password";
 
 
         boolean passwordMatches =

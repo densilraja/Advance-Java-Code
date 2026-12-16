@@ -59,11 +59,11 @@ public class JWTGenerator {
      * - Vault
      * - Other secret-management systems
      *
-     * For this learning example, we keep it here.
+     * For this learning example, it is read from the JWT_SECRET environment variable.
      */
 
     private static final String SECRET =
-            "my-secret-key-my-secret-key-my-secret-key";
+            System.getenv().getOrDefault("JWT_SECRET", "replace-with-a-long-random-secret-of-32-bytes-or-more");
 
 
     // ================================================================
