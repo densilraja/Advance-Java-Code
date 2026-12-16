@@ -9,7 +9,9 @@ public class Main {
 
         EntityManagerFactory emf =
                 Persistence.createEntityManagerFactory(
-                        "hibernate-persistence-unit");
+                        "hibernate-persistence-unit",
+                        java.util.Map.of("jakarta.persistence.jdbc.password",
+                                System.getenv().getOrDefault("DB_PASSWORD", ""));
 
         EntityManager em = emf.createEntityManager();
 
